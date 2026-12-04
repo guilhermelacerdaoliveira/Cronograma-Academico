@@ -2,8 +2,8 @@
 
 Aplicação web para organização de horários escolares, desenvolvida como Projeto Integrador para a Etec Bento Quirino. Roda direto no navegador, sem login e sem servidor.
 
-🔗 **Aplicação online:** [https://guilhermelacerdaoliveira.github.io/]
-🔗 **Repositório:** [https://github.com/guilhermelacerdaoliveira/Cronograma-Academico]
+🔗 **Aplicação online:** https://guilhermelacerdaoliveira.github.io/
+🔗 **Repositório:** https://github.com/guilhermelacerdaoliveira/Cronograma-Academico
 
 ---
 
@@ -11,9 +11,9 @@ Aplicação web para organização de horários escolares, desenvolvida como Pro
 
 | Nome completo | RM |
 |---|---|
-| [Gabriel Vasconcelos Arcênio da Silva] | [20240373] |
-| [Guilherme Lacerda Oliveira] | [20240510] |
-| [Eduardo Henrique de Oliveira Santos] | [20240440] |
+| Gabriel Vasconcelos Arcênio da Silva | 20240373 |
+| Guilherme Lacerda Oliveira | 20240510 |
+| Eduardo Henrique de Oliveira Santos | 20240440 |
 
 **Curso:** Desenvolvimento de Sistemas AMS — Etec Bento Quirino, Campinas/SP
 
@@ -95,7 +95,7 @@ Isso traz privacidade (os dados não saem do dispositivo), funcionamento offline
 | Item | Descrição |
 |---|---|
 | **Hospedagem** | GitHub Pages |
-| **Link da aplicação** | [https://guilhermelacerdaoliveira.github.io/] |
+| **Link da aplicação** | https://guilhermelacerdaoliveira.github.io/ |
 | **Linguagens e tecnologias** | JavaScript, React, Vite, HTML e CSS |
 | **Ambiente de execução** | Navegador web (a aplicação roda 100% no lado do cliente) |
 | **Infraestrutura** | Site estático, sem servidor próprio e sem banco de dados externo |
