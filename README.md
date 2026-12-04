@@ -1,27 +1,4 @@
-# 📅 Horário Escolar
 
-Aplicação web para organização de horários escolares, desenvolvida como Projeto Integrador para a Etec Bento Quirino. Roda direto no navegador, sem login e sem servidor.
-
-🔗 **Aplicação online:** [https://guilhermelacerdaoliveira.github.io/]
-🔗 **Repositório:** [https://github.com/guilhermelacerdaoliveira/Cronograma-Academico]
-
----
-
-## Integrantes
-
-| Nome completo | RM |
-|---|---|
-| [Gabriel Vasconcelos Arcênio da Silva] | [20240373] |
-| [Guilherme Lacerda Oliveira] | [20240510] |
-| [Eduardo Henrique de Oliveira Santos] | [20240440] |
-
-**Curso:** Desenvolvimento de Sistemas AMS — Etec Bento Quirino, Campinas/SP
-
----
-
-## Descrição do projeto
-
-No dia a dia escolar, muitos alunos têm dificuldade para acompanhar seus horários: o acesso ao horário nem sempre é prático, mudanças de aula e de sala são comunicadas de maneira informal, e aulas extras (como recuperações e reposições) são fáceis de esquecer.
 
 O **Horário Escolar** é uma solução simples para esse problema. O aluno monta o próprio horário, visualiza a semana completa em uma grade e cadastra aulas extras, tudo pelo navegador, sem criar conta.
 
